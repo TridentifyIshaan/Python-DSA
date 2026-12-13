@@ -144,6 +144,9 @@
 | [9](python/DSA/6.%20Arrays_Lists/B.%20Medium/9.py) | To rearrange elements by sign when number of +ve & -ve numbers are equal | 13/12/2026 |
 | [10](python/DSA/6.%20Arrays_Lists/B.%20Medium/10.py) | To rearrange elements by sign when number of +ve & -ve numbers are equal in optimal way | 13/12/2026 |
 | [11](python/DSA/6.%20Arrays_Lists/B.%20Medium/11.py) | To rearrange elements by sign when number of +ve & -ve numbers are unequal | 13/12/2026 |
+| [12](python/DSA/6.%20Arrays_Lists/B.%20Medium/12.py) | To find length of longest consecutive sequence | 13/12/2026 |
+| [13](python/DSA/6.%20Arrays_Lists/B.%20Medium/13.py) | To find length of longest consecutive sequence in better way | 13/12/2026 |
+| [14](python/DSA/6.%20Arrays_Lists/B.%20Medium/14.py) | To find length of longest consecutive sequence in optimal way | 13/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
