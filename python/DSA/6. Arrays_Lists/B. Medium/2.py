@@ -9,8 +9,6 @@
     - https://takeuforward.org/practice/dsa/two-sum
     - https://www.codechef.com/practice/course/arrays-intermediate/ARRAYSP04/problems/TWOSUMM
     - https://www.naukri.com/code360/problems/reading_6845742
-    
-
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''

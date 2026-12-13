@@ -135,6 +135,10 @@
 | --- | --- | --- |
 | [1](python/DSA/6.%20Arrays_Lists/B.%20Medium/1.py) | To find two sum | 12/12/2026 |
 | [2](python/DSA/6.%20Arrays_Lists/B.%20Medium/2.py) | To find two sum in optimal way (dictionary) | 12/12/2026 |
+| [3](python/DSA/6.%20Arrays_Lists/B.%20Medium/3.py) | To find maximum subarray sum | 12/12/2026 |
+| [4](python/DSA/6.%20Arrays_Lists/B.%20Medium/4.py) | To find maximum subarray sum in optimal way | 13/12/2026 |
+| [5](python/DSA/6.%20Arrays_Lists/B.%20Medium/5.py) | To find maximum sum subarray ignoring negative integers | 13/12/2026 |
+| [6](python/DSA/6.%20Arrays_Lists/B.%20Medium/6.py) | To find maximum sum subarray including all integers | 13/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
