@@ -139,6 +139,8 @@
 | [4](python/DSA/6.%20Arrays_Lists/B.%20Medium/4.py) | To find maximum subarray sum in optimal way | 13/12/2026 |
 | [5](python/DSA/6.%20Arrays_Lists/B.%20Medium/5.py) | To find maximum sum subarray ignoring negative integers | 13/12/2026 |
 | [6](python/DSA/6.%20Arrays_Lists/B.%20Medium/6.py) | To find maximum sum subarray including all integers | 13/12/2026 |
+| [7](python/DSA/6.%20Arrays_Lists/B.%20Medium/7.py) | To find best profit by buying & selling Stock | 13/12/2026 |
+| [8](python/DSA/6.%20Arrays_Lists/B.%20Medium/8.py) | To find best profit by buying & selling Stock in optimal way | 13/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
