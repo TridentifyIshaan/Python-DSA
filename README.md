@@ -141,6 +141,9 @@
 | [6](python/DSA/6.%20Arrays_Lists/B.%20Medium/6.py) | To find maximum sum subarray including all integers | 13/12/2026 |
 | [7](python/DSA/6.%20Arrays_Lists/B.%20Medium/7.py) | To find best profit by buying & selling Stock | 13/12/2026 |
 | [8](python/DSA/6.%20Arrays_Lists/B.%20Medium/8.py) | To find best profit by buying & selling Stock in optimal way | 13/12/2026 |
+| [9](python/DSA/6.%20Arrays_Lists/B.%20Medium/9.py) | To rearrange elements by sign when number of +ve & -ve numbers are equal | 13/12/2026 |
+| [10](python/DSA/6.%20Arrays_Lists/B.%20Medium/10.py) | To rearrange elements by sign when number of +ve & -ve numbers are equal in optimal way | 13/12/2026 |
+| [11](python/DSA/6.%20Arrays_Lists/B.%20Medium/11.py) | To rearrange elements by sign when number of +ve & -ve numbers are unequal | 13/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
