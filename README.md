@@ -146,7 +146,15 @@
 | [11](python/DSA/6.%20Arrays_Lists/B.%20Medium/11.py) | To rearrange elements by sign when number of +ve & -ve numbers are unequal | 13/12/2026 |
 | [12](python/DSA/6.%20Arrays_Lists/B.%20Medium/12.py) | To find length of longest consecutive sequence | 13/12/2026 |
 | [13](python/DSA/6.%20Arrays_Lists/B.%20Medium/13.py) | To find length of longest consecutive sequence in better way | 13/12/2026 |
-| [14](python/DSA/6.%20Arrays_Lists/B.%20Medium/14.py) | To find length of longest consecutive sequence in optimal way | 13/12/2026 |
+| [14](python/DSA/6.%20Arrays_Lists/B.%20Medium/14.py) | To find length of longest consecutive sequence in optimal way | 14/12/2026 |
+| [15](python/DSA/6.%20Arrays_Lists/B.%20Medium/15.py) | To iterate a 2-D array | 14/12/2026 |
+| [16](python/DSA/6.%20Arrays_Lists/B.%20Medium/16.py) | To print upper triangle of 2-D array | 14/12/2026 |
+| [17](python/DSA/6.%20Arrays_Lists/B.%20Medium/17.py) | To print lower triangle of 2-D array | 14/12/2026 |
+| [18](python/DSA/6.%20Arrays_Lists/B.%20Medium/18.py) | To print left diagonal of 2-D array | 14/12/2026 |
+| [19](python/DSA/6.%20Arrays_Lists/B.%20Medium/19.py) | To print right diagonal of 2-D array | 14/12/2026 |
+| [20](python/DSA/6.%20Arrays_Lists/B.%20Medium/20.py) | To print transpose of 2-D array | 14/12/2026 |
+| [21](python/DSA/6.%20Arrays_Lists/B.%20Medium/21.py) | To set columns and rows of a Matrix element carrying 0, zero. | 14/12/2026 |
+| [22](python/DSA/6.%20Arrays_Lists/B.%20Medium/22.py) | To set columns and rows of a Matrix element carrying 0, zero in optimal way | 14/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
