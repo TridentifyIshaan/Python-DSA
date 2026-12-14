@@ -158,6 +158,8 @@
 | [23](python/DSA/6.%20Arrays_Lists/B.%20Medium/23.py) | To rotate matrix by 90 degrees clockwise | 14/12/2026 |
 | [24](python/DSA/6.%20Arrays_Lists/B.%20Medium/24.py) | To rotate matrix by 90 degrees clockwise in optimal way | 14/12/2026 |
 | [25](python/DSA/6.%20Arrays_Lists/B.%20Medium/25.py) | To rotate matrix by 90 degrees anti-clockwise in optimal way | 14/12/2026 |
+| [26](python/DSA/6.%20Arrays_Lists/B.%20Medium/26.py) | To print matrix in spiral order | 14/12/2026 |
+| [27](python/DSA/6.%20Arrays_Lists/B.%20Medium/27.py) | To generate matrix in spiral order | 14/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
