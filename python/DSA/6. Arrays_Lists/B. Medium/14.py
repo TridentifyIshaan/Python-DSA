@@ -1,6 +1,6 @@
 '''
 > Date Created: 13/12/2026
-> Dates of Update: 
+> Dates of Update: 14/12/2026 
 > Author: Ishaan Rastogi
 > Purpose: To find length of longest consecutive sequence in optimal way
 > Problem Link:
@@ -9,7 +9,6 @@
     - https://takeuforward.org/practice/dsa/longest-consecutive-sequence-in-an-array
     - https://www.codechef.com/practice/course/arrays-strings-advanced/ARRAYSP06/problems/CONSECUTIVE
     - https://www.naukri.com/code360/problems/longest-consecutive-sequence_759408
-    - 
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
