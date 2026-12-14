@@ -155,6 +155,9 @@
 | [20](python/DSA/6.%20Arrays_Lists/B.%20Medium/20.py) | To print transpose of 2-D array | 14/12/2026 |
 | [21](python/DSA/6.%20Arrays_Lists/B.%20Medium/21.py) | To set columns and rows of a Matrix element carrying 0, zero. | 14/12/2026 |
 | [22](python/DSA/6.%20Arrays_Lists/B.%20Medium/22.py) | To set columns and rows of a Matrix element carrying 0, zero in optimal way | 14/12/2026 |
+| [23](python/DSA/6.%20Arrays_Lists/B.%20Medium/23.py) | To rotate matrix by 90 degrees clockwise | 14/12/2026 |
+| [24](python/DSA/6.%20Arrays_Lists/B.%20Medium/24.py) | To rotate matrix by 90 degrees clockwise in optimal way | 14/12/2026 |
+| [25](python/DSA/6.%20Arrays_Lists/B.%20Medium/25.py) | To rotate matrix by 90 degrees anti-clockwise in optimal way | 14/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
