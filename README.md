@@ -161,6 +161,14 @@
 | [26](python/DSA/6.%20Arrays_Lists/B.%20Medium/26.py) | To print matrix in spiral order | 14/12/2026 |
 | [27](python/DSA/6.%20Arrays_Lists/B.%20Medium/27.py) | To generate matrix in spiral order | 14/12/2026 |
 
+#### 6. Arrays_Lists/C. Hard
+
+| S. No. | Purpose | Date |
+| --- | --- | --- |
+| [1](python/DSA/6.%20Arrays_Lists/C.%20Hard/1.py) | To perform 3Sum | 15/12/2026 |
+| [2](python/DSA/6.%20Arrays_Lists/C.%20Hard/2.py) | To perform 3Sum in better way | 15/12/2026 |
+| [3](python/DSA/6.%20Arrays_Lists/C.%20Hard/3.py) | To perform 3Sum in optimal way | 15/12/2026 |
+
 ### 2. [Python Fundamentals & OOPs](python/)
 
 #### 1. Modules, Comments, Pip
