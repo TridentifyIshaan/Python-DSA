@@ -169,6 +169,13 @@
 | [2](python/DSA/6.%20Arrays_Lists/C.%20Hard/2.py) | To perform 3Sum in better way | 15/12/2026 |
 | [3](python/DSA/6.%20Arrays_Lists/C.%20Hard/3.py) | To perform 3Sum in optimal way | 15/12/2026 |
 
+#### 7. Binary Search
+
+| S. No. | Purpose | Date |
+| --- | --- | --- |
+| [1](python/DSA/7.%20Binary%20Search/1.py) | To perform binary search using iterative approach | 17/12/2026 |
+| [2](python/DSA/7.%20Binary%20Search/2.py) | To perform binary search using recursive approach | 17/12/2026 |
+
 ### 2. [Python Fundamentals & OOPs](python/)
 
 #### 1. Modules, Comments, Pip
