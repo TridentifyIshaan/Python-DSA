@@ -5,7 +5,6 @@
 > Purpose: To merge 2 sorted arrays without duplicates
 > Problem Link:
     - https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1
-    
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''

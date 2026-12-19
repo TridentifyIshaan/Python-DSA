@@ -1,13 +1,12 @@
 '''
 > Date Created: 17/12/2026
-> Dates of Update: 
+> Dates of Update: 19/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To perform binary search using recursive approach
 > Problem link:
     - https://leetcode.com/problems/binary-search/
     - https://www.geeksforgeeks.org/problems/who-will-win-1587115621/1
     - https://www.naukri.com/code360/problems/binary-search_972
-    - 
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
