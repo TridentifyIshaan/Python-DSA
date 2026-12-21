@@ -1,6 +1,6 @@
 '''
 > Date Created: 19/12/2026
-> Dates of Update:
+> Dates of Update: 21/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To find floor of the given element.
 > Problem link:
@@ -10,7 +10,7 @@
 > Program Status: 100% Working
 '''
 
-def lowerBound(arr,target):
+def findFloor(arr,target):
     n = len(arr)
     floor = -1 # change lb to floor and n to -1
     l = 0
@@ -23,4 +23,4 @@ def lowerBound(arr,target):
         else:
             r = mid-1 # do r = mid-1 here
     return floor
-print(lowerBound([1,1,1,2,3,3,5,6,7,7,7,9,12,12,13], 1))
+print(findFloor([1,1,1,2,3,3,5,6,7,7,7,9,12,12,13], 1))

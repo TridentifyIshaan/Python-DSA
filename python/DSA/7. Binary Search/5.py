@@ -1,6 +1,6 @@
 '''
 > Date Created: 19/12/2026
-> Dates of Update:
+> Dates of Update: 21/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To find upper bound of the given element.
 > Problem Link:
@@ -13,7 +13,7 @@
 > Program Status: 100% Working
 '''
 
-def lowerBound(arr,target):
+def upperBound(arr,target):
     n = len(arr)
     ub = n # change lb to ub
     l = 0
@@ -26,4 +26,4 @@ def lowerBound(arr,target):
         else:
             l = mid+1
     return ub
-print(lowerBound([1,1,1,2,3,3,5,6,7,7,7,9,12,12,13], 1))
+print(upperBound([1,1,1,2,3,3,5,6,7,7,7,9,12,12,13], 1))
