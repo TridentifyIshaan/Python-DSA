@@ -121,13 +121,14 @@
 | [20](python/DSA/6.%20Arrays_Lists/A.%20Easy/20.py) | To move zeros to the end of the list in optimal way | 11/12/2026 |
 | [21](python/DSA/6.%20Arrays_Lists/A.%20Easy/21.py) | To do Linear Search | 11/12/2026 |
 | [22](python/DSA/6.%20Arrays_Lists/A.%20Easy/22.py) | To merge 2 sorted arrays without duplicates | 11/12/2026 |
-| [23](python/DSA/6.%20Arrays_Lists/A.%20Easy/23.py) | To merge 2 sorted arrays with duplicates | 11/12/2026 |
-| [24](python/DSA/6.%20Arrays_Lists/A.%20Easy/24.py) | To merge 2 sorted arrays with duplicates but in-place | 11/12/2026 |
-| [25](python/DSA/6.%20Arrays_Lists/A.%20Easy/25.py) | To merge 2 sorted arrays without using any extra space (in-place split into a and b) | 11/12/2026 |
-| [26](python/DSA/6.%20Arrays_Lists/A.%20Easy/26.py) | To find missing number in array | 11/12/2026 |
-| [27](python/DSA/6.%20Arrays_Lists/A.%20Easy/27.py) | To find missing number in array using dictionary | 11/12/2026 |
-| [28](python/DSA/6.%20Arrays_Lists/A.%20Easy/28.py) | To find missing number in array in optimal way | 11/12/2026 |
-| [29](python/DSA/6.%20Arrays_Lists/A.%20Easy/29.py) | To find maximum consecutive ones | 11/12/2026 |
+| [23](python/DSA/6.%20Arrays_Lists/A.%20Easy/23.py) | To find floor and ceil (values not index) of the given element in an unsorted array. | 19/12/2026 |
+| [24](python/DSA/6.%20Arrays_Lists/A.%20Easy/24.py) | To merge 2 sorted arrays with duplicates | 19/12/2026 |
+| [25](python/DSA/6.%20Arrays_Lists/A.%20Easy/25.py) | To merge 2 sorted arrays with duplicates but in-place | 19/12/2026 |
+| [26](python/DSA/6.%20Arrays_Lists/A.%20Easy/26.py) | To merge 2 sorted arrays without using any extra space (in-place split into a and b) | 19/12/2026 |
+| [27](python/DSA/6.%20Arrays_Lists/A.%20Easy/27.py) | To find missing number in array | 19/12/2026 |
+| [28](python/DSA/6.%20Arrays_Lists/A.%20Easy/28.py) | To find missing number in array using dictionary | 19/12/2026 |
+| [29](python/DSA/6.%20Arrays_Lists/A.%20Easy/29.py) | To find missing number in array in optimal way | 19/12/2026 |
+| [30](python/DSA/6.%20Arrays_Lists/A.%20Easy/30.py) | To find maximum consecutive ones | 19/12/2026 |
 
 #### 6. Arrays_Lists/B. Medium
 
@@ -174,7 +175,13 @@
 | S. No. | Purpose | Date |
 | --- | --- | --- |
 | [1](python/DSA/7.%20Binary%20Search/1.py) | To perform binary search using iterative approach | 17/12/2026 |
-| [2](python/DSA/7.%20Binary%20Search/2.py) | To perform binary search using recursive approach | 17/12/2026 |
+| [2](python/DSA/7.%20Binary%20Search/2.py) | To perform binary search using recursive approach | 19/12/2026 |
+| [3](python/DSA/7.%20Binary%20Search/3.py) | To find lower bound of the given element. | 19/12/2026 |
+| [4](python/DSA/7.%20Binary%20Search/4.py) | To find ceil of the given element. | 19/12/2026 |
+| [5](python/DSA/7.%20Binary%20Search/5.py) | To find upper bound of the given element. | 19/12/2026 |
+| [6](python/DSA/7.%20Binary%20Search/6.py) | To find floor of the given element. | 19/12/2026 |
+| [7](python/DSA/7.%20Binary%20Search/7.py) | To find floor and ceil (values not index) of the given element. | 19/12/2026 |
+| [8](python/DSA/7.%20Binary%20Search/8.py) | To search insert position | 21/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
