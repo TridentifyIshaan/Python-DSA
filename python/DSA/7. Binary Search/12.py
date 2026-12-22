@@ -2,7 +2,7 @@
 > Date Created: 22/12/2026
 > Dates of Update:
 > Author: Ishaan Rastogi
-> Purpose: To count occurrences in an sorted array in an optimal way
+> Purpose: To count occurrences in a sorted array in an optimal way
 > Problem link:
     - https://www.geeksforgeeks.org/problems/number-of-occurrence2259/1
     - https://takeuforward.org/practice/dsa/count-occurrences-in-a-sorted-array

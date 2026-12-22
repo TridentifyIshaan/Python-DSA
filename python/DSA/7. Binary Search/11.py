@@ -2,7 +2,7 @@
 > Date Created: 22/12/2026
 > Dates of Update:
 > Author: Ishaan Rastogi
-> Purpose: To count occurrences in an sorted array
+> Purpose: To count occurrences in a sorted array
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
