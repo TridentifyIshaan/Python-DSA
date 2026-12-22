@@ -189,6 +189,8 @@
 | [13](python/DSA/7.%20Binary%20Search/13.py) | To search in a rotated sorted array  without duplicates | 22/12/2026 |
 | [14](python/DSA/7.%20Binary%20Search/14.py) | To search in a rotated sorted array without duplicates in an optimal way | 22/12/2026 |
 | [15](python/DSA/7.%20Binary%20Search/15.py) | To search in a rotated sorted array with duplicates in an optimal way | 22/12/2026 |
+| [16](python/DSA/7.%20Binary%20Search/16.py) | To find minimum in rotated sorted array | 22/12/2026 |
+| [17](python/DSA/7.%20Binary%20Search/17.py) | To find minimum in rotated sorted array in an optimal way | 22/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 

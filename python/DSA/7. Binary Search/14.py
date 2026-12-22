@@ -9,6 +9,7 @@
     - https://takeuforward.org/practice/dsa/search-in-rotated-sorted-array-i
     - https://neetcode.io/problems/find-target-in-rotated-sorted-array/question
     - https://www.naukri.com/code360/problems/search-in-rotated-sorted-array_630450
+    - https://www.naukri.com/code360/problems/maximum-sum-rectangle_1082554
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
