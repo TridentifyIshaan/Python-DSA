@@ -186,8 +186,9 @@
 | [10](python/DSA/7.%20Binary%20Search/10.py) | To find first (lower bound) & last (upper bound) position of an element in optimal way | 22/12/2026 |
 | [11](python/DSA/7.%20Binary%20Search/11.py) | To count occurrences in a sorted array | 22/12/2026 |
 | [12](python/DSA/7.%20Binary%20Search/12.py) | To count occurrences in a sorted array in an optimal way | 22/12/2026 |
-| [13](python/DSA/7.%20Binary%20Search/13.py) | To search in a rotated sorted array | 22/12/2026 |
-| [14](python/DSA/7.%20Binary%20Search/14.py) | To search in a rotated sorted array in an optimal way | 22/12/2026 |
+| [13](python/DSA/7.%20Binary%20Search/13.py) | To search in a rotated sorted array  without duplicates | 22/12/2026 |
+| [14](python/DSA/7.%20Binary%20Search/14.py) | To search in a rotated sorted array without duplicates in an optimal way | 22/12/2026 |
+| [15](python/DSA/7.%20Binary%20Search/15.py) | To search in a rotated sorted array with duplicates in an optimal way | 22/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 

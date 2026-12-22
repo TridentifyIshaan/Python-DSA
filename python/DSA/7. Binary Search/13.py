@@ -2,7 +2,7 @@
 > Date Created: 22/12/2026
 > Dates of Update:
 > Author: Ishaan Rastogi
-> Purpose: To search in a rotated sorted array
+> Purpose: To search in a rotated sorted array  without duplicates
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''

@@ -2,7 +2,7 @@
 > Date Created: 22/12/2026
 > Dates of Update:
 > Author: Ishaan Rastogi
-> Purpose: To search in a rotated sorted array in an optimal way
+> Purpose: To search in a rotated sorted array without duplicates in an optimal way
 > Problem link:
     - https://leetcode.com/problems/search-in-rotated-sorted-array/
     - https://www.geeksforgeeks.org/problems/search-in-a-rotated-array4618/1
