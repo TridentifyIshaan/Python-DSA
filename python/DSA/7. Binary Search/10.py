@@ -1,6 +1,6 @@
 '''
 > Date Created: 21/12/2026
-> Dates of Update:
+> Dates of Update: 22/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To find first (lower bound) & last (upper bound) position of an element in optimal way
 > Problem link:
@@ -9,6 +9,7 @@
     - https://takeuforward.org/practice/dsa/first-and-last-occurrence
     - https://www.naukri.com/code360/problems/first-and-last-position-of-an-element-in-sorted-array_1082549
     - https://www.naukri.com/code360/problems/first-and-last-position-of-an-element-in-sorted-array_839724
+    - https://www.codechef.com/practice/course/binary-search/INTBINS01/problems/FIRSTNDLAST
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''

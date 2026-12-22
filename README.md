@@ -183,7 +183,9 @@
 | [7](python/DSA/7.%20Binary%20Search/7.py) | To find floor and ceil (values not index) of the given element. | 19/12/2026 |
 | [8](python/DSA/7.%20Binary%20Search/8.py) | To search insert position | 21/12/2026 |
 | [9](python/DSA/7.%20Binary%20Search/9.py) | To find first (lower bound) & last (upper bound) position of an element | 21/12/2026 |
-| [10](python/DSA/7.%20Binary%20Search/10.py) | To find first (lower bound) & last (upper bound) position of an element in optimal way | 21/12/2026 |
+| [10](python/DSA/7.%20Binary%20Search/10.py) | To find first (lower bound) & last (upper bound) position of an element in optimal way | 22/12/2026 |
+| [11](python/DSA/7.%20Binary%20Search/11.py) | To count occurrences in an sorted array | 22/12/2026 |
+| [12](python/DSA/7.%20Binary%20Search/12.py) | To count occurrences in an sorted array in an optimal way | 22/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
