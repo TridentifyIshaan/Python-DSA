@@ -192,6 +192,12 @@
 | [16](python/DSA/7.%20Binary%20Search/16.py) | To find minimum in rotated sorted array | 22/12/2026 |
 | [17](python/DSA/7.%20Binary%20Search/17.py) | To find minimum in rotated sorted array in an optimal way | 22/12/2026 |
 
+#### 8. Strings
+
+| S. No. | Purpose | Date |
+| --- | --- | --- |
+| [1](python/DSA/8.%20Strings/1.py) | To remove outermost close paranthesis | 26/12/2026 |
+
 ### 2. [Python Fundamentals & OOPs](python/)
 
 #### 1. Modules, Comments, Pip
