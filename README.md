@@ -197,6 +197,8 @@
 | S. No. | Purpose | Date |
 | --- | --- | --- |
 | [1](python/DSA/8.%20Strings/1.py) | To remove outermost close paranthesis | 26/12/2026 |
+| [2](python/DSA/8.%20Strings/2.py) | To reverse words in a string | 27/12/2026 |
+| [3](python/DSA/8.%20Strings/3.py) | To reverse letters in a string | 27/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
