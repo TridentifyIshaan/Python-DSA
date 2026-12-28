@@ -201,6 +201,7 @@
 | [3](python/DSA/8.%20Strings/3.py) | To reverse letters in a string | 27/12/2026 |
 | [4](python/DSA/8.%20Strings/4.py) | To find largest odd number in a string | 27/12/2026 |
 | [5](python/DSA/8.%20Strings/5.py) | To find largest even number in a string | 27/12/2026 |
+| [6](python/DSA/8.%20Strings/6.py) | To find Longest Common Prefix | 28/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
