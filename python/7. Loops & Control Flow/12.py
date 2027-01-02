@@ -3,20 +3,22 @@
 > Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To print star pattern
-***
-**
-* for n = 3
+  *
+ * *
+* * * for n = 3
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 
 '''
 For n = 3, => Taking n+1 rows
-i = 0, print 3 stars
-i = 1, print 2 stars
-i = 2, print 1 star for n = 3
+1st row, 1 star, 2 outside spaces
+2nd row, 2 stars, 1 outside spaces
+3rd row, 3 stars, 0 outside space for n = 3
+
 '''
 
 n = int(input("Enter the number of rows: "))
 for i in range(n+1):
-  print("*" * (n-i)) # to print stars
+    print(" " * (n-i), end="") # to print spaces
+    print("* " * (i)) # to print stars with an inside space after each star

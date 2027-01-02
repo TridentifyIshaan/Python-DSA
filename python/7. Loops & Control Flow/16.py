@@ -2,23 +2,13 @@
 > Date Created: 20/07/2025
 > Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
-> Purpose: To print star pattern
-*****
- ***
-  *  for n = 3
+> Purpose: To print a table in reverse order using for loop
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 
-'''
+n = int(input("Enter the number: "))
 
-i = 0 , 5 star, 0 space
-i = 1 , 3 star, 1 space
-i = 2 , 1 star, 2 spaces for n = 3
-
-'''
-
-n = int(input("Enter the number of rows: "))
-for i in range(n+1):
-    print(" " * (i), end="") # to print spaces
-    print("*" * (2*(n-i)-1)) # to print stars
+# i = 0, i = 1, ..., i = 10 => 10, 9, 8, ..., 0
+for i in range(11): # range(11) generates numbers from 0 to 10
+    print(f"{n} x {10 - i} = {n * (10 - i)}")

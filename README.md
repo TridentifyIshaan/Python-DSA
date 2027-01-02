@@ -31,12 +31,13 @@
 | [1](python/DSA/1.%20Basic_Maths_Logic/1.py) | To count the digits of a non-negative number. | 07/12/2026 |
 | [2](python/DSA/1.%20Basic_Maths_Logic/2.py) | To count the digits of a non-negative number using log. | 07/12/2026 |
 | [3](python/DSA/1.%20Basic_Maths_Logic/3.py) | To reverse a number | 07/12/2026 |
-| [4](python/DSA/1.%20Basic_Maths_Logic/4.py) | To check if a number is palindrome or not. | 07/12/2026 |
+| [4](python/DSA/1.%20Basic_Maths_Logic/4.py) | To check if a number is palindrome or not. | 02/01/2027 |
 | [5](python/DSA/1.%20Basic_Maths_Logic/5.py) | To check if a number is palindrome or not. Ignore negative sign of numbers. | 07/12/2026 |
-| [6](python/DSA/1.%20Basic_Maths_Logic/6.py) | To check if a number is armstrong or not. | 07/12/2026 |
-| [7](python/DSA/1.%20Basic_Maths_Logic/7.py) | To print all the factors of a number. | 07/12/2026 |
-| [8](python/DSA/1.%20Basic_Maths_Logic/8.py) | To print all the factors of a number by better solution. | 07/12/2026 |
-| [9](python/DSA/1.%20Basic_Maths_Logic/9.py) | To print all the factors of a number by optimal solution. | 07/12/2026 |
+| [6](python/DSA/1.%20Basic_Maths_Logic/6.py) | To check if a number is armstrong or not. | 02/01/2027 |
+| [7](python/DSA/1.%20Basic_Maths_Logic/7.py) | To check whether a number is prime or not | 02/01/2027 |
+| [8](python/DSA/1.%20Basic_Maths_Logic/8.py) | To print all the factors of a number. | 07/12/2026 |
+| [9](python/DSA/1.%20Basic_Maths_Logic/9.py) | To print all the factors of a number by better solution. | 07/12/2026 |
+| [10](python/DSA/1.%20Basic_Maths_Logic/10.py) | To print all the factors of a number by optimal solution. | 07/12/2026 |
 
 #### 2. Hashing Basics
 
@@ -68,14 +69,15 @@
 
 | S. No. | Purpose | Date |
 | --- | --- | --- |
-| [1](python/DSA/4.%20Functional%20Recursion/1.py) | To find factorial of a number | 07/12/2026 |
-| [2](python/DSA/4.%20Functional%20Recursion/2.py) | To reverse a list/array using recursion | 07/12/2026 |
-| [3](python/DSA/4.%20Functional%20Recursion/3.py) | To reverse a list/array using while loop | 07/12/2026 |
-| [4](python/DSA/4.%20Functional%20Recursion/4.py) | To check if a string is palindrome or not using while loop | 07/12/2026 |
-| [5](python/DSA/4.%20Functional%20Recursion/5.py) | To check if a string is palindrome or not using recursion | 07/12/2026 |
-| [6](python/DSA/4.%20Functional%20Recursion/6.py) | To check if a string is palindrome with alphanumeric and punctuation cases using recursion | 07/12/2026 |
-| [7](python/DSA/4.%20Functional%20Recursion/7.py) | To check if a string is palindrome with alphanumeric and punctuation cases using while loop | 07/12/2026 |
-| [8](python/DSA/4.%20Functional%20Recursion/8.py) | To find the fibonacci number | 07/12/2026 |
+| [1](python/DSA/4.%20Functional%20Recursion/1.py) | To print factorial of a number using loops | 02/01/2027 |
+| [2](python/DSA/4.%20Functional%20Recursion/2.py) | To find factorial of a number using recursion | 02/01/2027 |
+| [3](python/DSA/4.%20Functional%20Recursion/3.py) | To reverse a list/array using recursion | 07/12/2026 |
+| [4](python/DSA/4.%20Functional%20Recursion/4.py) | To reverse a list/array using while loop | 07/12/2026 |
+| [5](python/DSA/4.%20Functional%20Recursion/5.py) | To check if a string is palindrome or not using while loop | 07/12/2026 |
+| [6](python/DSA/4.%20Functional%20Recursion/6.py) | To check if a string is palindrome or not using recursion | 07/12/2026 |
+| [7](python/DSA/4.%20Functional%20Recursion/7.py) | To check if a string is palindrome with alphanumeric and punctuation cases using recursion | 07/12/2026 |
+| [8](python/DSA/4.%20Functional%20Recursion/8.py) | To check if a string is palindrome with alphanumeric and punctuation cases using while loop | 07/12/2026 |
+| [9](python/DSA/4.%20Functional%20Recursion/9.py) | To find the fibonacci number | 07/12/2026 |
 
 #### 5. Sorting Algorithms
 
@@ -205,6 +207,8 @@
 | [7](python/DSA/8.%20Strings/7.py) | To find Isomorphic Strings | 28/12/2026 |
 | [8](python/DSA/8.%20Strings/8.py) | To check one string is rotation of another | 02/01/2027 |
 | [9](python/DSA/8.%20Strings/9.py) | To check one string is rotation of another in optimal way | 02/01/2027 |
+| [10](python/DSA/8.%20Strings/10.py) | To check if 2 strings are anagrams of each other | 02/01/2027 |
+| [11](python/DSA/8.%20Strings/11.py) | To check if 2 strings are anagrams of each other in optimal way | 02/01/2027 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
@@ -270,9 +274,9 @@
 | [3](python/7.%20Loops%20&%20Control%20Flow/3.py) | To print the table of a given number using loops | 07/12/2026 |
 | [4](python/7.%20Loops%20&%20Control%20Flow/4.py) | To print a given number in repition using loops | 07/12/2026 |
 | [5](python/7.%20Loops%20&%20Control%20Flow/5.py) | To print names starting with a given letter from a list | 07/12/2026 |
-| [6](python/7.%20Loops%20&%20Control%20Flow/6.py) | To check whether a number is prime or not | 07/12/2026 |
-| [7](python/7.%20Loops%20&%20Control%20Flow/7.py) | To print the sum of the first n natural numbers using loops | 07/12/2026 |
-| [8](python/7.%20Loops%20&%20Control%20Flow/8.py) | To print factorial of a number using loops | 07/12/2026 |
+| [6](python/7.%20Loops%20&%20Control%20Flow/6.py) | To print the sum of the first n natural numbers using loops | 07/12/2026 |
+| [7](python/7.%20Loops%20&%20Control%20Flow/7.py) | To print star pattern | 07/12/2026 |
+| [8](python/7.%20Loops%20&%20Control%20Flow/8.py) | To print star pattern | 07/12/2026 |
 | [9](python/7.%20Loops%20&%20Control%20Flow/9.py) | To print star pattern | 07/12/2026 |
 | [10](python/7.%20Loops%20&%20Control%20Flow/10.py) | To print star pattern | 07/12/2026 |
 | [11](python/7.%20Loops%20&%20Control%20Flow/11.py) | To print star pattern | 07/12/2026 |
@@ -280,9 +284,7 @@
 | [13](python/7.%20Loops%20&%20Control%20Flow/13.py) | To print star pattern | 07/12/2026 |
 | [14](python/7.%20Loops%20&%20Control%20Flow/14.py) | To print star pattern | 07/12/2026 |
 | [15](python/7.%20Loops%20&%20Control%20Flow/15.py) | To print star pattern | 07/12/2026 |
-| [16](python/7.%20Loops%20&%20Control%20Flow/16.py) | To print star pattern | 07/12/2026 |
-| [17](python/7.%20Loops%20&%20Control%20Flow/17.py) | To print star pattern | 07/12/2026 |
-| [18](python/7.%20Loops%20&%20Control%20Flow/18.py) | To print a table in reverse order using for loop | 07/12/2026 |
+| [16](python/7.%20Loops%20&%20Control%20Flow/16.py) | To print a table in reverse order using for loop | 07/12/2026 |
 
 #### 8. Functions & Recursions
 

@@ -1,14 +1,15 @@
 '''
-> Date Created: 15/09/2026
-> Dates of Update: 07/12/2026
+> Date Created: 20/07/2025
+> Dates of Update: 07/12/2026, 02/01/2027
 > Author: Ishaan Rastogi
-> Purpose: To find factorial of a number
+> Purpose: To print factorial of a number using loops
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 
-def fact(N):
-    if N == 0 or N == 1:
-        return 1
-    return N * fact(N-1)
-print(fact(5))
+def factorial(n):
+    factorial = 1
+    for i in range(2,n+1):
+        factorial *= i
+    return factorial
+print(factorial(5))

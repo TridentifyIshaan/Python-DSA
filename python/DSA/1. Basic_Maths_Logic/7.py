@@ -1,15 +1,21 @@
 '''
-> Date Created: 01/08/2026
-> Dates of Update: 13/09/2026, 07/12/2026
+> Date Created: 20/07/2025
+> Dates of Update: 07/12/2026, 02/01/2027
 > Author: Ishaan Rastogi
-> Purpose: To print all the factors of a number.
+> Purpose: To check whether a number is prime or not
+> Problem link:
+    - https://www.geeksforgeeks.org/problems/prime-number2314/1
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 
-def factorOf(num, result=[]):
-    for i in range(1,num+1):
-        if num%i == 0: # if remainder is 0, that number is a factor
-            result.append(i) # appending factors
-    return result
-print(factorOf(20))
+def isPrime(n):
+    if n <= 1:
+        return False
+    for i in range(2, n):
+        if (n % i) == 0:
+            return False
+            break
+    else:
+        return True
+print(isPrime(23))
