@@ -203,6 +203,8 @@
 | [5](python/DSA/8.%20Strings/5.py) | To find largest even number in a string | 27/12/2026 |
 | [6](python/DSA/8.%20Strings/6.py) | To find Longest Common Prefix | 28/12/2026 |
 | [7](python/DSA/8.%20Strings/7.py) | To find Isomorphic Strings | 28/12/2026 |
+| [8](python/DSA/8.%20Strings/8.py) | To check one string is rotation of another | 02/01/2027 |
+| [9](python/DSA/8.%20Strings/9.py) | To check one string is rotation of another in optimal way | 02/01/2027 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
